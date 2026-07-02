@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "static-site",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /private/tmp/claude-501/-Users-robertamerson-Desktop-WillettRandallPatchBeagles/60a02f35-710c-4366-9365-1a08a0bccd3f/scratchpad/site-preview && exec python3 -m http.server 8813"],
+      "port": 8813
+    }
+  ]
+}
